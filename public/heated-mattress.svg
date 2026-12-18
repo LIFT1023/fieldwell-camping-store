@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs><linearGradient id="room" x2="0" y2="1"><stop stop-color="#514a3e"/><stop offset="1" stop-color="#262c26"/></linearGradient></defs>
+  <rect width="800" height="900" fill="url(#room)"/>
+  <rect x="62" y="70" width="676" height="520" rx="8" fill="#6c6656"/>
+  <rect x="90" y="98" width="620" height="464" fill="#343a32"/>
+  <circle cx="400" cy="310" r="118" fill="#a27a54" opacity=".2"/>
+  <path d="M0 590h800v310H0Z" fill="#34372f"/>
+  <path d="M80 430h640v320H80Z" fill="#9a7a58"/>
+  <path d="M80 430h640v70H80Z" fill="#b58f64"/>
+  <path d="m110 500 580 0-40 250H150Z" fill="#d1c09b"/>
+  <path d="m150 500 540 0-40 80H190Z" fill="#ede2c7"/>
+  <path d="M400 500v250" stroke="#c1ae89" stroke-width="5"/>
+  <circle cx="400" cy="300" r="38" fill="#df9c50"/>
+  <circle cx="400" cy="300" r="16" fill="#f2c46e"/>
+  <g fill="#e2a45a" opacity=".9"><circle cx="680" cy="170" r="5"/><circle cx="710" cy="210" r="4"/><circle cx="650" cy="220" r="6"/></g>
+</svg>
